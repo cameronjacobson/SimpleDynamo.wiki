@@ -2,3 +2,9 @@
 
 ## Available Methods:
 ***
+* consistent
+* addNames
+* addKey
+* projection
+* consumed
+* getResults
