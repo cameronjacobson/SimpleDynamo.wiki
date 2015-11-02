@@ -2,3 +2,4 @@
 
 ## Available Methods:
 ***
+* getResults
