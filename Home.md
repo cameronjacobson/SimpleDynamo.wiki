@@ -16,7 +16,7 @@ Welcome to the SimpleDynamo wiki!
 * [UpdateItem](UpdateItem)
 * [UpdateTable](UpdateTable)
 
-** List of Methods:
+## List of Methods:
 ***
 * AddAttributes
 * addGlobal
