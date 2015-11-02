@@ -2,3 +2,8 @@
 
 ## Available Methods:
 ***
+* table
+* multiDelete
+* multiPut
+* consumed
+* metrics
