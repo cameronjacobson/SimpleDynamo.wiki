@@ -2,3 +2,5 @@
 
 ## Available Methods:
 ***
+* limit
+* getResults
