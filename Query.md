@@ -2,3 +2,16 @@
 
 ## Available Methods:
 ***
+* consistent
+* startKey
+* addNames
+* addValues
+* limit
+* projection
+* consumed
+* desc
+* specific | projected | count | all (maps to options in "Select" attribute)
+* getResults
+* expressions
+* conditions
+* setIndex
