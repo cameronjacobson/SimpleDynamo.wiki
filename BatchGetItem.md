@@ -2,3 +2,9 @@
 
 ## Available Methods:
 ***
+* table
+* consistent
+* addNames
+* addKeys
+* projection
+* getResults
