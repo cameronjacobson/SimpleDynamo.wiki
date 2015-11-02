@@ -13,3 +13,4 @@
 * segment
 * specific | projected | all | count
 * filters
+* getResults
