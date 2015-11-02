@@ -11,7 +11,7 @@
 * consumed
 * desc
 * specific | projected | count | all (maps to options in "Select" attribute)
-* getResults
 * expressions
 * conditions
 * setIndex
+* getResults
