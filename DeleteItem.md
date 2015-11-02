@@ -2,3 +2,11 @@
 
 ## Available Methods:
 ***
+* conditional
+* addNames
+* addValues
+* addKey
+* consumed
+* metrics
+* setReturnValues
+* getResults
