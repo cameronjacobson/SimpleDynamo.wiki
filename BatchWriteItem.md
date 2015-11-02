@@ -7,3 +7,4 @@
 * multiPut
 * consumed
 * metrics
+* getResults
