@@ -18,7 +18,7 @@ Welcome to the SimpleDynamo wiki!
 
 ## List of Methods:
 ***
-* AddAttributes
+* addAttributes
 * addGlobal
 * addItem
 * addKey
