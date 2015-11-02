@@ -15,3 +15,38 @@ Welcome to the SimpleDynamo wiki!
 * [Scan](Scan)
 * [UpdateItem](UpdateItem)
 * [UpdateTable](UpdateTable)
+
+** List of Methods:
+***
+* AddAttributes
+* addGlobal
+* addItem
+* addKey
+* addKeys
+* addLocal
+* addNames
+* addSchema
+* addValues
+* conditions
+* conditional
+* consistent
+* consumed
+* desc
+* expressions
+* filters
+* getResults
+* limit
+* metrics
+* multiDelete
+* multiPut
+* projection
+* segment
+* setIndex
+* setReturnValues
+* specific | projected | count | all
+* startKey
+* stream
+* table
+* throughput
+* updates
+
