@@ -2,3 +2,10 @@
 
 ## Available Methods:
 ***
+* addAttributes
+* addGlobal
+* addSchema
+* addLocal
+* throughput
+* stream
+* getResults
