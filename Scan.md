@@ -2,3 +2,14 @@
 
 ## Available Methods:
 ***
+* consistent
+* addNames
+* addValues
+* startKey
+* limit
+* projection
+* setIndex
+* consumed
+* segment
+* specific | projected | all | count
+* filters
