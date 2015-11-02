@@ -1,2 +1,4 @@
+[AWS Documentation](http://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_DeleteTable.html)
+
 ## Available Methods:
 ***
