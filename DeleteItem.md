@@ -2,11 +2,11 @@
 
 ## Available Methods:
 ***
-* [conditional](All-Methods#)
-* [addNames](All-Methods#)
-* [addValues](All-Methods#)
-* [addKey](All-Methods#)
-* [consumed](All-Methods#)
-* [metrics](All-Methods#)
-* [setReturnValues](All-Methods#)
-* [getResults](All-Methods#)
+* [conditional](All-Methods#conditional)
+* [addNames](All-Methods#addNames)
+* [addValues](All-Methods#addValues)
+* [addKey](All-Methods#addKey)
+* [consumed](All-Methods#consumed)
+* [metrics](All-Methods#metrics)
+* [setReturnValues](All-Methods#setReturnValues)
+* [getResults](All-Methods#getResults)
