@@ -12,3 +12,7 @@
 * [Scan](Scan)
 * [UpdateItem](UpdateItem)
 * [UpdateTable](UpdateTable)
+
+### Data Types
+* [GlobalIndex](GlobalIndex)
+* [LocalIndex](LocalIndex)
