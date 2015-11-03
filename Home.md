@@ -1,7 +1,6 @@
 Welcome to the SimpleDynamo wiki!
 
 ## List of Actions:
-***
 * [BatchGetItem](BatchGetItem)
 * [BatchWriteItem](BatchWriteItem)
 * [CreateTable](CreateTable)
