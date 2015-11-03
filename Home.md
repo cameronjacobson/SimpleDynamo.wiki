@@ -19,34 +19,34 @@ Welcome to the SimpleDynamo wiki!
 ## List of Methods:
 ***
 * [addAttributes](All-Methods#addAttributes)
-* addGlobal
-* addItem
-* addKey
-* addKeys
-* addLocal
-* addNames
-* addSchema
-* addValues
-* conditions
-* conditional
-* consistent
-* consumed
-* desc
-* expressions
-* filters
-* getResults
-* limit
-* metrics
-* multiDelete
-* multiPut
-* projection
-* segment
-* setIndex
-* setReturnValues
-* specific | projected | count | all
-* startKey
-* stream
-* table
-* throughput
-* updates
+* [addGlobal](All-Methods#addGlobal)
+* [addItem](All-Methods#addItem)
+* [addKey](All-Methods#addKey)
+* [addKeys](All-Methods#addKeys)
+* [addLocal](All-Methods#addLocal)
+* [addNames](All-Methods#addNames)
+* [addSchema](All-Methods#addSchema)
+* [addValues](All-Methods#addValues)
+* [conditions](All-Methods#conditions)
+* [conditional](All-Methods#conditional)
+* [consistent](All-Methods#consistent)
+* [consumed](All-Methods#consumed)
+* [desc](All-Methods#desc)
+* [expressions](All-Methods#expressions)
+* [filters](All-Methods#filters)
+* [getResults](All-Methods#getResults)
+* [limit](All-Methods#limit)
+* [metrics](All-Methods#metrics)
+* [multiDelete](All-Methods#multiDelete)
+* [multiPut](All-Methods#multiPut)
+* [projection](All-Methods#projection)
+* [segment](All-Methods#segment)
+* [setIndex](All-Methods#setIndex)
+* [setReturnValues](All-Methods#setReturnValues)
+* [specific | projected | count | all](All-Methods#specific)
+* [startKey](All-Methods#startKey)
+* [stream](All-Methods#stream)
+* [table](All-Methods#table)
+* [throughput](All-Methods#throughput)
+* [updates](All-Methods#updates)
 
