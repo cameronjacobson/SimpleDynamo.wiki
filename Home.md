@@ -4,7 +4,7 @@ When I first started working on this project the objectives were simple. (1) Red
 
 I hope it's obvious, when you look at the `examples/*.php` that I've achieved objective #1.  Objective #2 is accomplished by making [method chaining](https://en.wikipedia.org/wiki/Method_chaining) a central feature of the project.
 
-For the 13 main "actions" that you can call, you chain all methods together, building up the structure of your call to AWS.  Finally, in all 13 actions, you will call the "getResults()" method in order to finally make the call to the AWS infrastructure.
+For the 13 main "actions" that you can call, you chain all methods together, building up the structure of your call to AWS.  Finally, in all 13 actions, you will call the "getResults()" method in order to make the call to the AWS infrastructure.
 
 ## List of Actions:
 * [BatchGetItem](BatchGetItem)
