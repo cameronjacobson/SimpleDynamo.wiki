@@ -2,11 +2,11 @@
 
 ## Available Methods:
 ***
-* conditions
-* addNames
-* addValues
-* addItem
-* consumed
-* metrics
-* setReturnValues
-* getResults
+* [conditions](All-Methods#)
+* [addNames](All-Methods#)
+* [addValues](All-Methods#)
+* [addItem](All-Methods#)
+* [consumed](All-Methods#)
+* [metrics](All-Methods#)
+* [setReturnValues](All-Methods#)
+* [getResults](All-Methods#)
