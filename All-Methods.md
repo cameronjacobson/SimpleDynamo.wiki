@@ -30,4 +30,5 @@
 ## stream()
 ## table()
 ## throughput()
+<a name="updates">
 ## updates()
