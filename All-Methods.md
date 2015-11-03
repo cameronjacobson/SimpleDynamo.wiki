@@ -35,6 +35,10 @@
 ## addValues()
 
 
+<a name="alterGlobal">
+## alterGlobal()
+
+
 <a name="conditions">
 ## conditions()
 
