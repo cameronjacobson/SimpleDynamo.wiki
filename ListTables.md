@@ -2,5 +2,5 @@
 
 ## Available Methods:
 ***
-* limit
-* getResults
+* [limit](All-Methods#)
+* [getResults](All-Methods#)
