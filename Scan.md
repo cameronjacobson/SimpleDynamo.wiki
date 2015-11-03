@@ -2,15 +2,15 @@
 
 ## Available Methods:
 ***
-* consistent
-* addNames
-* addValues
-* startKey
-* limit
-* projection
-* setIndex
-* consumed
-* segment
-* specific | projected | all | count
-* filters
-* getResults
+* [consistent](All-Methods#)
+* [addNames](All-Methods#)
+* [addValues](All-Methods#)
+* [startKey](All-Methods#)
+* [limit](All-Methods#)
+* [projection](All-Methods#)
+* [setIndex](All-Methods#)
+* [consumed](All-Methods#)
+* [segment](All-Methods#)
+* [specific | projected | all | count](All-Methods#)
+* [filters](All-Methods#)
+* [getResults](All-Methods#)
