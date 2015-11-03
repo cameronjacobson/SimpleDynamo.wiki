@@ -2,9 +2,9 @@
 
 ## Available Methods:
 ***
-* table
-* multiDelete
-* multiPut
-* consumed
-* metrics
-* getResults
+* [table](All-Methods#)
+* [multiDelete](All-Methods#)
+* [multiPut](All-Methods#)
+* [consumed](All-Methods#)
+* [metrics](All-Methods#)
+* [getResults](All-Methods#)
