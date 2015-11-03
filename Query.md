@@ -1,7 +1,6 @@
 [AWS Documentation](http://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_Query.html)
 
 ## Available Methods:
-***
 * [consistent](All-Methods#consistent)
 * [startKey](All-Methods#startKey)
 * [addNames](All-Methods#addNames)
