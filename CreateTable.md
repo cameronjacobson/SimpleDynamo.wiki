@@ -2,10 +2,10 @@
 
 ## Available Methods:
 ***
-* addAttributes
-* addGlobal
-* addSchema
-* addLocal
-* throughput
-* stream
-* getResults
+* [addAttributes](All-Methods#)
+* [addGlobal](All-Methods#)
+* [addSchema](All-Methods#)
+* [addLocal](All-Methods#)
+* [throughput](All-Methods#)
+* [stream](All-Methods#)
+* [getResults](All-Methods#)
