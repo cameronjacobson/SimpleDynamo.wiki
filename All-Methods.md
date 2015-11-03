@@ -1,5 +1,4 @@
 # Methods:
-***
 <a name="addAttributes">
 ## addAttributes()
 
