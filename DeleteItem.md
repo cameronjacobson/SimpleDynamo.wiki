@@ -1,7 +1,6 @@
 [AWS Documentation](http://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_DeleteItem.html)
 
 ## Available Methods:
-***
 * [conditional](All-Methods#conditional)
 * [addNames](All-Methods#addNames)
 * [addValues](All-Methods#addValues)
