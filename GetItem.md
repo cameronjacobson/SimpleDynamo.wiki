@@ -2,9 +2,9 @@
 
 ## Available Methods:
 ***
-* consistent
-* addNames
-* addKey
-* projection
-* consumed
-* getResults
+* [consistent](All-Methods#)
+* [addNames](All-Methods#)
+* [addKey](All-Methods#)
+* [projection](All-Methods#)
+* [consumed](All-Methods#)
+* [getResults](All-Methods#)
