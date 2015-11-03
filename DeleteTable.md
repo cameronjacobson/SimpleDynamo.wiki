@@ -2,4 +2,4 @@
 
 ## Available Methods:
 ***
-* [getResults](All-Methods#)
+* [getResults](All-Methods#getResults)
