@@ -1,6 +1,6 @@
 # Getting Started
 
-When I first started working on this project the objectives were simple. (1) Reduce verbosity of the AWS PHP SDK version of DynamoDB interface (2) Make sure the new version of the interface is composable.
+When I first started working on this project the objectives were simple. (1) Reduce verbosity of the AWS PHP SDK version of DynamoDB interface without losing access to any core features of the interface (2) Make sure the new version of the interface is composable.
 
 I hope it's obvious, when you look at the `examples/*.php` that I've achieved objective #1.  Objective #2 is accomplished by making [method chaining](https://en.wikipedia.org/wiki/Method_chaining) a central feature of the project.
 
