@@ -1,5 +1,7 @@
 # Getting Started
 
+NOTE:  This project has been under heavy development for the last several weeks.  Perhaps it's safe to say we're at V0.0.1 as of 2015-11-17 and at least for the near future.  Please keep this in mind if you decide to use this for one of your own projects.  It should be relatively easy to get up to speed with the code and fork if you need to make changes.  Please feel free to report bugs / send pull requests back to the project.  I am building this for the purpose of deploying a project (hopefully many) to production, but everything at the moment is subject to change, though I do feel stability in the core concepts used to implement this.
+
 When I first started working on this project the objectives were simple. (1) Reduce verbosity of the AWS PHP SDK version of DynamoDB interface without losing access to any core features of the interface (2) Make sure the new version of the interface is composable.
 
 I hope it's obvious, when you look at the `examples/*.php` that I've achieved objective #1.  Objective #2 is accomplished by making [method chaining](https://en.wikipedia.org/wiki/Method_chaining) a central feature of the project.
