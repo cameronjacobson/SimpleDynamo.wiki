@@ -11,6 +11,10 @@
 ## addItem()
 
 
+<a name="deleteKey">
+## deleteKey()
+
+
 <a name="addKey">
 ## addKey()
 
