@@ -3,3 +3,13 @@
 ## Available Methods:
 * [limit](All-Methods#limit)
 * [getResults](All-Methods#getResults)
+
+```
+// EXAMPLE:
+
+  $db->ListTables()
+    ->limit(1)
+    ->getResults();
+
+
+```
