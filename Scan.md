@@ -13,3 +13,37 @@
 * [specific | projected | all | count](All-Methods#specific)
 * [filters](All-Methods#filters)
 * [getResults](All-Methods#getResults)
+
+```
+// EXAMPLE:
+
+  $db->Scan('mytabletest')
+    ->consistent()
+    ->addNames(array(
+      '#C1'=>'col1',
+      '#C2'=>'col2'
+    ))
+    ->addValues(array(
+      ':val1'=>1,
+      ':val2'=>3
+    ))
+    ->startKey(array('id1'=>41,'id2'=>'aaa'))
+    ->setIndex('id1')
+    ->filters(function(){
+      return $this->__and(array(
+        '#C1 = :val1',
+        '#C2 < :val2'
+      ));
+    })
+    ->limit(1)
+    ->projection(array(
+        'a','c',
+    ))
+    ->consumed('TOTAL')
+    ->desc()
+    ->specific() // OR projected() OR all() OR ->count
+    ->segment(1,2)
+    ->getResults();
+
+
+```
