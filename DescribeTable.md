@@ -2,3 +2,12 @@
 
 ## Available Methods:
 * [getResults](All-Methods#getResults)
+
+
+```
+// EXAMPLE:
+
+  $db->DescribeTable('tablename')
+    ->getResults()
+
+```
