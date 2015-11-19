@@ -15,6 +15,10 @@
 ## deleteKey()
 
 
+<a name="updateKey">
+## updateKey()
+
+
 <a name="addKey">
 ## addKey()
 
