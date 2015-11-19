@@ -7,3 +7,24 @@
 * [projection](All-Methods#projection)
 * [consumed](All-Methods#consumed)
 * [getResults](All-Methods#getResults)
+
+
+```
+// EXAMPLE:
+
+  $db->GetItem('sampletable')
+    ->consistent()
+    ->addNames(array(
+      '#C1'=>'col1',
+      '#C2'=>'col2'
+    ))
+    ->addKey('keyname','keyvalue')
+    ->projection(array(
+      '#C1',
+      '#C2'
+    ))
+    ->consumed('TOTAL')
+    ->getResults();
+
+
+```
