@@ -2,3 +2,13 @@
 
 ## Available Methods:
 * [getResults](All-Methods#getResults)
+
+
+```
+// EXAMPLE:
+
+  $db->DeleteTable('tablename')
+    ->getResults();
+
+
+```
